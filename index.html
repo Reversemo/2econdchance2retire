@@ -495,6 +495,24 @@ html{scroll-padding-top:270px}
  .bar .nav2 .wrap{justify-content:flex-start;gap:26px}
 }
 
+
+/* Main branding scrolls; only desktop section navigation stays visible. */
+.bar{position:static}
+body>.nav2{position:sticky;top:0;z-index:50;background:#14110e;border-top:1px solid #645333;border-bottom:1px solid #645333}
+body>.nav2 .wrap{max-width:1440px;justify-content:space-between;gap:28px;padding-top:6px;padding-bottom:6px}
+body>.nav2 a{color:#e3c987}
+body>.nav2 a:hover,body>.nav2 a[aria-current=true]{color:#fbf9f4;border-bottom-color:#e3c987}
+html{scroll-padding-top:76px}
+[id]{scroll-margin-top:76px}
+.faq-two .sec-head{top:90px}
+.why-video{top:90px}
+@media(max-width:900px){
+ body>.nav2{position:static}
+ html{scroll-padding-top:16px}
+ [id]{scroll-margin-top:16px}
+ .faq-two .sec-head,.why-video{position:static}
+}
+@media(max-width:600px){body>.nav2 .wrap{justify-content:flex-start;gap:26px}}
 </style>
 </head>
 <body id="top">
@@ -508,8 +526,8 @@ html{scroll-padding-top:270px}
 </div>
 <a class="btn btn--sm bar-cta" href="https://calendar.app.google/TJNemybu54qNw85G7" target="_blank" rel="noopener">Book a 10-minute call</a>
 </div>
-<nav class="nav2" aria-label="Sections"><div class="wrap"><a href="#why">The why</a><a href="#facts">The facts</a><a href="#numbers">The cost</a><a href="#compare">Compare</a><a href="#questions">Questions</a><a href="#about">About Rishi</a></div></nav>
 </header>
+<nav class="nav2" aria-label="Sections"><div class="wrap"><a href="#why">The why</a><a href="#facts">The facts</a><a href="#numbers">The cost</a><a href="#compare">Compare</a><a href="#questions">Questions</a><a href="#about">About Rishi</a></div></nav>
 
 <main>
 <section class="why" id="why"><div class="wrap"><div class="why-grid">
